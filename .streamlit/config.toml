@@ -1,0 +1,56 @@
+# TrustML UI theme: neutral surfaces, one blue accent, colour only for status and data.
+# Both a light and a dark theme are defined; users switch in the app menu (top right).
+
+[theme]
+font = "sans-serif"                       # Source Sans (ships with Streamlit)
+codeFont = "monospace"
+baseFontSize = 15
+baseRadius = "8px"
+buttonRadius = "6px"
+headingFontSizes = ["1.6rem", "1.3rem", "1.1rem", "1rem", "0.95rem", "0.9rem"]
+headingFontWeights = [650, 600, 600, 600, 600, 600]
+metricValueFontSize = "1.55rem"
+metricValueFontWeight = 600
+showWidgetBorder = true
+showSidebarBorder = true
+
+[theme.light]
+primaryColor = "#1f6fd1"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f5f6f8"
+textColor = "#1b1f24"
+linkColor = "#1f6fd1"
+borderColor = "#dfe2e7"
+dataframeHeaderBackgroundColor = "#f5f6f8"
+chartCategoricalColors = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"]
+
+[theme.light.sidebar]
+backgroundColor = "#f5f6f8"
+secondaryBackgroundColor = "#ffffff"
+
+[theme.dark]
+primaryColor = "#4b93ec"
+backgroundColor = "#0f1115"
+secondaryBackgroundColor = "#181b21"
+textColor = "#e4e7eb"
+linkColor = "#6aa6f0"
+borderColor = "#2b303a"
+dataframeHeaderBackgroundColor = "#181b21"
+chartCategoricalColors = ["#338ced", "#e76624", "#00a888", "#d28e05", "#e24d8b", "#0aac23", "#9887ef", "#eb6263"]
+
+[theme.dark.sidebar]
+backgroundColor = "#13161b"
+secondaryBackgroundColor = "#1b1f26"
+
+[server]
+# Only this computer can open the UI. The UI talks to the API from localhost, so exposing it on the
+# network would let other devices use the Settings page and your API key.
+address = "127.0.0.1"
+maxUploadSize = 200
+runOnSave = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
